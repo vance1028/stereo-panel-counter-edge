@@ -1,0 +1,168 @@
+{
+  "parameters": {
+    "recorder": {
+      "one": 1,
+      "ready": 16,
+      "ends": 44,
+      "legacyTrial": 15,
+      "newTrial": 18
+    },
+    "old": {
+      "confirmed": [
+        "keys"
+      ],
+      "pending": [
+        "supply"
+      ],
+      "latest": 71
+    },
+    "new": {
+      "confirmed": [
+        "keys"
+      ],
+      "needed": [
+        "brownout",
+        "lamp"
+      ],
+      "latest": 53
+    },
+    "test": {
+      "truePulseRange": [
+        8,
+        13
+      ],
+      "defaultLampLength": [
+        10,
+        25
+      ]
+    },
+    "physical": {
+      "splitApproval": true,
+      "onlyRelevant": "替换控制子板仍须现场再次复验"
+    },
+    "priorRelease": {
+      "case": "r9",
+      "part": "e3",
+      "phase": "delivered"
+    },
+    "setup": {
+      "oldTransfer": 4,
+      "newTransfer": 3,
+      "requiresNewCapture": true
+    },
+    "receiptAt": 35
+  },
+  "devices": [
+    [
+      "pad-old",
+      "line",
+      6
+    ],
+    [
+      "panel-new",
+      "binary",
+      13
+    ],
+    [
+      "recorder",
+      "udp",
+      4
+    ],
+    [
+      "service",
+      "binary",
+      9
+    ]
+  ],
+  "events": [
+    [
+      3,
+      "pad-old",
+      "edge",
+      {
+        "pad": "P1",
+        "boot": 6,
+        "pin": "row2",
+        "from": 2,
+        "to": 11,
+        "level": 1,
+        "wave": [
+          0,
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    [
+      7,
+      "panel-new",
+      "signal",
+      {
+        "panel": "N2",
+        "kind": "red",
+        "visible": true,
+        "at": 7
+      }
+    ],
+    [
+      10,
+      "recorder",
+      "load",
+      {
+        "fixture": "rack",
+        "part": "m9",
+        "source": "S1",
+        "pin": "in",
+        "plugged": true,
+        "at": 10
+      }
+    ],
+    [
+      12,
+      "service",
+      "repair",
+      {
+        "case": "t31",
+        "part": "m9",
+        "phase": "pending",
+        "seenBy": "desk"
+      }
+    ],
+    [
+      22,
+      "panel-new",
+      "signal",
+      {
+        "panel": "N2",
+        "kind": "default",
+        "visible": true,
+        "at": 22
+      }
+    ],
+    [
+      24,
+      "recorder",
+      "load",
+      {
+        "fixture": "rack",
+        "part": "m2",
+        "source": "S1",
+        "pin": "pwr",
+        "plugged": false,
+        "at": 24
+      }
+    ],
+    [
+      28,
+      "service",
+      "repair",
+      {
+        "case": "r9",
+        "part": "e3",
+        "phase": "delivered",
+        "seenBy": "counter"
+      }
+    ]
+  ]
+}
