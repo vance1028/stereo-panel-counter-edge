@@ -50,7 +50,24 @@
       "newTransfer": 3,
       "requiresNewCapture": true
     },
-    "receiptAt": 35
+    "receiptAt": 35,
+    "referenceWaveforms": {
+      "key": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "supply": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "sampleTickMs": 2
+    }
   },
   "devices": [
     [

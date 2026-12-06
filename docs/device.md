@@ -4,4 +4,4 @@
 
 控制端用 JSON 行。advance 的 to 将模拟时钟前推并送出已有来件。inject 带 id（设备名）、kind 和 body，可发送新的原始观测。isolate、connect、restart、drop-reply 指定一个 id，分别用于模拟断接、重新接触、单设备启动以及丢失下条接收确认。requests 显示各设备真实收到的请求。台架不替运营人员决定物理结果。不同业务设备的 payload 见下列字段说明。
 
-edge 给 pad、boot、pin、from、to、level、wave；signal 给 panel、kind、visible、at；load 给 fixture、part、source、pin、plugged、at；repair 给 case、part、phase、seenBy。可注入的波形是合成数。只见默认亮灯无法追因，允许操作都在本机台架。 recorder.parameters 给一次试验后的器具所需搬动时间。簿记上已领过的 r9 不参与本次两单的可办范围。维修人员必须从实际替换后的新引脚观察独立复验。
+edge 给 pad、boot、pin、from、to、level、wave；signal 给 panel、kind、visible、at；load 给 fixture、part、source、pin、plugged、at；repair 给 case、part、phase、seenBy。可注入的波形是合成数。只见默认亮灯无法追因，允许操作都在本机台架。 recorder.parameters 给一次试验后的器具所需搬动时间。簿记上已领过的 r9 不参与本次两单的可办范围。维修人员必须从实际替换后的新引脚观察独立复验。 referenceWaveforms 里的低值合成参考序列供申请对照，不能代替实际响应证明。
